@@ -814,3 +814,7 @@ Model outputs, anomaly scores and risk scores are analytical signals. They are n
 **Trace the signal. Connect the evidence. Prioritize the investigation.**
 
 </div>
+
+## Investigation evidence review
+
+Keep every investigative lead traceable to its source fields and processing steps. Preserve provenance during normalization, distinguish network observations from blockchain facts, and make model or heuristic contributions explainable. A risk score is a prioritization aid; it must not be presented as proof of criminal activity. Document offline dependencies and demo limitations alongside reproducibility instructions.
