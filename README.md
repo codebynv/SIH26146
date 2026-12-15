@@ -818,3 +818,13 @@ Model outputs, anomaly scores and risk scores are analytical signals. They are n
 ## Investigation evidence review
 
 Keep every investigative lead traceable to its source fields and processing steps. Preserve provenance during normalization, distinguish network observations from blockchain facts, and make model or heuristic contributions explainable. A risk score is a prioritization aid; it must not be presented as proof of criminal activity. Document offline dependencies and demo limitations alongside reproducibility instructions.
+
+## Investigation pipeline validation
+
+Review each stage of the BitTrace AI pipeline independently and then verify the hand-off between stages:
+
+- Confirm that parsed input fields retain their original source references.
+- Validate normalized records before correlation or graph construction.
+- Check that missing or conflicting identifiers are represented as uncertainty rather than silently merged.
+- Keep rule-based indicators and model-generated signals distinguishable in the output.
+- Verify that exported reports include the time window, data sources, and limitations used to produce the result.
