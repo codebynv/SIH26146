@@ -828,3 +828,7 @@ Review each stage of the BitTrace AI pipeline independently and then verify the 
 - Check that missing or conflicting identifiers are represented as uncertainty rather than silently merged.
 - Keep rule-based indicators and model-generated signals distinguishable in the output.
 - Verify that exported reports include the time window, data sources, and limitations used to produce the result.
+
+## Model evaluation discipline
+
+Separate training, validation, and test data before tuning. Record the baseline, selected metrics, threshold choices, and known limitations for each experiment. Compare model signals with simple rule-based baselines and retain evidence for false-positive and false-negative review.
