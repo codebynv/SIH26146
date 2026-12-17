@@ -832,3 +832,7 @@ Review each stage of the BitTrace AI pipeline independently and then verify the 
 ## Model evaluation discipline
 
 Separate training, validation, and test data before tuning. Record the baseline, selected metrics, threshold choices, and known limitations for each experiment. Compare model signals with simple rule-based baselines and retain evidence for false-positive and false-negative review.
+
+## Dataset split and leakage review
+
+Check that related observations from the same entity or time window do not unintentionally cross evaluation splits. Fit preprocessing only on training data, apply the learned transformation to held-out data, and record the split strategy with each reported metric.
