@@ -836,3 +836,14 @@ Separate training, validation, and test data before tuning. Record the baseline,
 ## Dataset split and leakage review
 
 Check that related observations from the same entity or time window do not unintentionally cross evaluation splits. Fit preprocessing only on training data, apply the learned transformation to held-out data, and record the split strategy with each reported metric.
+
+## Investigation evidence traceability
+
+Keep each investigation conclusion connected to its supporting evidence:
+
+- Assign a stable reference to each transaction or evidence item used in an analysis.
+- Record the source and retrieval context for external observations.
+- Separate raw observations from derived features and model-generated assessments.
+- Make it possible to trace a displayed finding back to the records that support it.
+- Mark missing or unavailable evidence explicitly rather than treating it as negative evidence.
+- Keep reviewer notes and corrections distinguishable from automated outputs.
