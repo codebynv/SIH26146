@@ -847,3 +847,14 @@ Keep each investigation conclusion connected to its supporting evidence:
 - Make it possible to trace a displayed finding back to the records that support it.
 - Mark missing or unavailable evidence explicitly rather than treating it as negative evidence.
 - Keep reviewer notes and corrections distinguishable from automated outputs.
+
+## Model evaluation reporting checklist
+
+Keep model performance claims interpretable and reproducible:
+
+- State the evaluation dataset and split strategy.
+- Report the relevant class distribution alongside aggregate metrics.
+- Include precision, recall, and F1 where class imbalance matters.
+- Explain the cost of false positives and false negatives for the investigation workflow.
+- Compare against a simple baseline using the same evaluation data.
+- Record model version and threshold with each reported result.
