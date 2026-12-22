@@ -858,3 +858,8 @@ Keep model performance claims interpretable and reproducible:
 - Explain the cost of false positives and false negatives for the investigation workflow.
 - Compare against a simple baseline using the same evaluation data.
 - Record model version and threshold with each reported result.
+
+
+## Data Provenance and Leakage Review
+
+Document where each dataset field originates, when it was collected, and how it is transformed before training. Check that features do not expose information unavailable at prediction time, and keep train, validation, and test separation intact. Record exclusions and preprocessing decisions with each evaluation run.
