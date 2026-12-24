@@ -863,3 +863,8 @@ Keep model performance claims interpretable and reproducible:
 ## Data Provenance and Leakage Review
 
 Document where each dataset field originates, when it was collected, and how it is transformed before training. Check that features do not expose information unavailable at prediction time, and keep train, validation, and test separation intact. Record exclusions and preprocessing decisions with each evaluation run.
+
+
+## Model Drift Monitoring Plan
+
+Define which input and outcome signals should be monitored after deployment, how often they are reviewed, and what change triggers investigation. Separate data-distribution shifts from changes in model performance, and document the reference baseline. Treat alerts as prompts for analysis rather than automatic proof of model failure.
