@@ -868,3 +868,8 @@ Document where each dataset field originates, when it was collected, and how it 
 ## Model Drift Monitoring Plan
 
 Define which input and outcome signals should be monitored after deployment, how often they are reviewed, and what change triggers investigation. Separate data-distribution shifts from changes in model performance, and document the reference baseline. Treat alerts as prompts for analysis rather than automatic proof of model failure.
+
+
+## Baseline Model Comparison
+
+Compare candidate model results against a simple, clearly defined baseline evaluated on the same data split and metrics. Record preprocessing, random seeds, and evaluation conditions so differences are meaningful. Report where the candidate improves or regresses instead of presenting a single aggregate score without context.
