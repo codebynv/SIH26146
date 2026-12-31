@@ -873,3 +873,8 @@ Define which input and outcome signals should be monitored after deployment, how
 ## Baseline Model Comparison
 
 Compare candidate model results against a simple, clearly defined baseline evaluated on the same data split and metrics. Record preprocessing, random seeds, and evaluation conditions so differences are meaningful. Report where the candidate improves or regresses instead of presenting a single aggregate score without context.
+
+
+## Reproducibility Metadata
+
+Record the dataset version, split identifier, random seed, preprocessing configuration, and model settings for each experiment. Keep this metadata alongside evaluation outputs so results can be compared without relying on undocumented notebook state. Avoid storing credentials or private raw data in experiment records.
