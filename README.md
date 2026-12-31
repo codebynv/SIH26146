@@ -878,3 +878,8 @@ Compare candidate model results against a simple, clearly defined baseline evalu
 ## Reproducibility Metadata
 
 Record the dataset version, split identifier, random seed, preprocessing configuration, and model settings for each experiment. Keep this metadata alongside evaluation outputs so results can be compared without relying on undocumented notebook state. Avoid storing credentials or private raw data in experiment records.
+
+
+## Prediction Monitoring and Alert Review
+
+Define monitoring signals for prediction volume, confidence distribution, and downstream outcomes where labels become available. Set review thresholds using an established baseline and investigate sustained changes before deciding whether retraining is necessary. Record alert context and investigation outcomes so monitoring decisions remain explainable.
