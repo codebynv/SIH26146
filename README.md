@@ -883,3 +883,8 @@ Record the dataset version, split identifier, random seed, preprocessing configu
 ## Prediction Monitoring and Alert Review
 
 Define monitoring signals for prediction volume, confidence distribution, and downstream outcomes where labels become available. Set review thresholds using an established baseline and investigate sustained changes before deciding whether retraining is necessary. Record alert context and investigation outcomes so monitoring decisions remain explainable.
+
+
+## Dataset Shift Investigation
+
+When monitoring detects a change in input distributions, compare the affected features with the training and validation reference data. Check whether the shift is caused by collection changes, preprocessing differences, or a genuine population change. Record the investigation and avoid retraining until the impact on prediction quality is understood.
